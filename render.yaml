@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: music-bot
+    env: docker
+    plan: free
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false

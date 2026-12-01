@@ -1,0 +1,6 @@
+*.json
+downloads/
+tor-data/
+torrc.runtime
+__pycache__/
+.env
